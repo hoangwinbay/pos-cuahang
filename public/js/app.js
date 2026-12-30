@@ -329,13 +329,13 @@ function handleOfflineApi(url, options = {}) {
   return { success: true };
 }
 
-const DEFAULT_CLOUD_SERVER = 'https://pos-cuahang.onrender.com';
+const DEFAULT_CLOUD_SERVER = 'https://pos-cuahang-4yyd.onrender.com';
 
-// Server Base URL resolver (Mặc định liên thông 100% với https://pos-cuahang.onrender.com)
+// Server Base URL resolver (Mặc định liên thông 100% với https://pos-cuahang-4yyd.onrender.com)
 function getApiBaseUrl() {
   let custom = localStorage.getItem('pos_server_url');
   // Tu dong don dep cac duong link khong con kha dung hoac Render bi suspend
-  if (custom && (custom.includes('trycloudflare.com') || custom.includes('pos-cuahang.onrender.com'))) {
+  if (custom && (custom.includes('trycloudflare.com') || custom.includes('pos-cuahang.onrender.com') || custom.includes('pos-cuahang-vqw1.onrender.com'))) {
     localStorage.removeItem('pos_server_url');
     custom = null;
   }

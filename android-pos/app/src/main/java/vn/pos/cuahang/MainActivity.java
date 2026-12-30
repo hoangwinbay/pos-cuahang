@@ -32,7 +32,7 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
 public class MainActivity extends Activity {
-    private static final String POS_URL = "https://pos-cuahang-vqw1.onrender.com/";
+    private static final String POS_URL = "https://pos-cuahang-4yyd.onrender.com/";
     private static final String ACTION_USB_PERMISSION = "vn.pos.cuahang.USB_PERMISSION";
 
     private WebView webView;

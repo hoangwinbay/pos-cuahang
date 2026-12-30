@@ -16,4 +16,4 @@ Khi thực hiện bất kỳ thay đổi nào liên quan đến giao diện Web 
 
 3. **LUÔN REBUILD MOUNT VÀ DEPLOY RENDER**:
    - Mỗi lần sửa `public/index.html`, luôn chạy `npm run build` để đồng bộ template `public/js/mount.js`.
-   - Sau khi hoàn thành, commit và `git push origin main` để Render tự động deploy lên `https://pos-cuahang.onrender.com`.
+   - Sau khi hoàn thành, commit và `git push origin main` để Render tự động deploy lên `https://pos-cuahang-4yyd.onrender.com`.
